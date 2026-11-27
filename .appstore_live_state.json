@@ -1,0 +1,12 @@
+{
+ "source": "Apple iTunes Lookup API",
+ "retire_after_consecutive_misses": 3,
+ "live_ids": [
+  "6802015210",
+  "6757205395"
+ ],
+ "miss_counts": {
+  "6757205395": 0,
+  "6802015210": 0
+ }
+}

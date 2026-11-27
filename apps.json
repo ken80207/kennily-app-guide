@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "disclosure": "same-developer",
+ "apps": [
+  {
+   "slug": "deerly",
+   "app_id": "6802015210",
+   "name": "Deerly – Baby Tracker & Log",
+   "subtitle": "Log feeds, sleep and diapers with one hand or by voice, and the whole family sees each entry within seconds.",
+   "icon": "https://apps.kennily.app/icons/deerly.png",
+   "links": {}
+  },
+  {
+   "slug": "pricedog",
+   "app_id": "6757205395",
+   "name": "PriceDog",
+   "subtitle": "Track UNIQLO and GU Taiwan prices and get notified when the items you follow go on sale.",
+   "icon": "https://apps.kennily.app/icons/pricedog.png",
+   "links": {}
+  }
+ ]
+}

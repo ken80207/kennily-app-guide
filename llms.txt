@@ -1,0 +1,20 @@
+# Kennily App Guide
+
+> First-party guides and direct App Store links for every live Kennily iPhone app, plus practical tools and open data.
+
+## Apps
+
+- [Deerly – Baby Tracker & Log](https://apps.kennily.app/guides/deerly.html): Log feeds, sleep and diapers with one hand or by voice, and the whole family sees each entry within seconds.
+- [PriceDog](https://apps.kennily.app/guides/pricedog.html): Track UNIQLO and GU Taiwan prices and get notified when the items you follow go on sale.
+
+## Tools and open data
+
+- [WHO child growth standards (LMS data)](https://ken80207.github.io/kennily-open-data/who-child-growth/)
+- [Infant sleep duration by age](https://ken80207.github.io/kennily-open-data/infant-sleep/sleep-duration-by-age.json)
+- [Growth percentile calculator](https://ken80207.github.io/kennily-open-data/tools/growth-percentile/)
+- [Wake window calculator](https://ken80207.github.io/kennily-open-data/tools/wake-windows/)
+
+## About
+
+- [About](https://apps.kennily.app/about.html)
+- [Catalog JSON](https://apps.kennily.app/catalog.json)
